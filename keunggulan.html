@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keunggulan | Nabila Skincare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        :root {
+            --white: #ffffff;
+            --soft-pink: #fdf2f2;
+            --accent-pink: #b07d83;
+            --text-dark: #1a1a1a;
+            --text-muted: #666666;
+        }
+
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #fafafa; color: var(--text-dark); }
+
+        .header-nav {
+            padding: 20px 0;
+            background: var(--white);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .back-nav { text-decoration: none; color: #888; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 2px; }
+        .back-nav:hover { color: var(--accent-pink); }
+
+        .main-wrapper { padding: 160px 0 100px; }
+        .section-title { font-size: 2rem; font-weight: 600; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 2px; }
+        .subtitle { color: var(--text-muted); margin-bottom: 70px; }
+
+        .advantage-card {
+            background: var(--white);
+            padding: 50px 30px;
+            border-radius: 30px;
+            text-align: center;
+            height: 100%;
+            transition: 0.4s;
+            border: 1px solid #f0f0f0;
+        }
+        .advantage-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.08); }
+        
+        .icon-wrapper { font-size: 2.5rem; color: var(--accent-pink); margin-bottom: 25px; }
+        .card-title { font-weight: 600; margin-bottom: 20px; font-size: 1.25rem; }
+        .card-text { color: var(--text-muted); font-size: 0.95rem; line-height: 1.7; }
+
+        footer { 
+            background-color: #b07d83; /* Warna Pink */
+            padding: 40px 0; 
+            border-top: 1px solid #fce4e4; 
+            text-align: center;
+            font-size: 0.8rem; 
+            color: #fdf2f2; /* Warna teks pink tua agar kontras */
+            text-transform: uppercase; 
+            letter-spacing: 2px;
+        
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav class="header-nav">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a href="index.html" class="back-nav"><i class="fa-solid fa-arrow-left me-2"></i>Kembali ke Beranda</a>
+        </div>
+    </nav>
+
+    <main class="main-wrapper container">
+        <div class="text-center">
+            <h2 class="section-title">Kenapa Memilih Kami?</h2>
+            <p class="subtitle">Kami berdedikasi untuk memberikan pengalaman perawatan kulit terbaik yang aman dan transparan.</p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-4">
+                <div class="advantage-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-leaf"></i></div>
+                    <h5 class="card-title">Bahan Berkualitas</h5>
+                    <p class="card-text">Kami menggunakan ekstrak alami pilihan yang diproses dengan teknologi modern. Setiap tetes produk kami dirancang untuk menutrisi secara mendalam tanpa merusak barrier kulit Anda.</p>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="advantage-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-circle-check"></i></div>
+                    <h5 class="card-title">Aman & Teruji</h5>
+                    <p class="card-text">Setiap produk Nabila Skincare telah melalui uji klinis yang ketat dan terdaftar resmi di BPOM. Keamanan Anda adalah prioritas utama dalam setiap formulasi kami.</p>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="advantage-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-headset"></i></div>
+                    <h5 class="card-title">Customer Care</h5>
+                    <p class="card-text">Tim ahli kami selalu siap sedia membantu Anda memilih produk yang paling tepat untuk jenis kulit Anda. Kami hadir memberikan solusi personal, bukan sekadar produk.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            &copy; 2026 Nabila Skincare. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>

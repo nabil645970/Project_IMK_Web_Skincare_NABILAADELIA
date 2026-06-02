@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skincare - Kulit Sehat, Cantik Alami</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top py-3 shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="logo.png" alt="Nabila Skincare Logo" class="brand-logo-img me-2">
+                <span class="fw-bold tracking-wide text-uppercase" style="color: #4a7c59; font-size: 1.15rem;">NABILA SKINCARE</span>
+            </a>
+            <button class="navbar-collapse-toggle d-lg-none border-0 bg-transparent" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fa-solid fa-bars fs-4"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 text-uppercase small fw-medium">
+                    <li class="nav-item"><a class="nav-link active mx-2" href="#heroCarousel">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link mx-2" href="kategori.html">Kategori</a></li>
+                    <li class="nav-item"><a class="nav-link mx-2" href="produk.html">Produk</a></li>
+                    <li class="nav-item"><a class="nav-link mx-2" href="keunggulan.html">Keunggulan</a></li>
+                    <li class="nav-item"><a class="nav-link mx-2" href="tentangkami.html">Tentang Kami</a></li>
+                    <li class="nav-item"><a class="nav-link mx-2" href="artikel.html">Artikel</a></li>
+                    <li class="nav-item"><a class="nav-link mx-2" href="kontak.html">Kontak</a></li>
+                </ul>
+                <div class="d-flex align-items-center justify-content-center gap-3">
+                    <a href="login.html" id="loginBtn" class="btn px-4 rounded-1 btn-sm fw-semibold text-white" style="background-color: #b07d83;">LOGIN</a>
+                    <a href="keranjang.html" class="text-dark position-relative fs-5">
+                        <i class="fa-solid fa-shopping-bag"></i>
+                        <span id="cart-badge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" 
+                        style="font-size: 0.6rem; display: none;">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active bg-success"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" class="bg-success"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" class="bg-success"></button>
+        </div>
+        <div class="carousel-inner bg-light-cream">
+            <div class="carousel-item active py-5">
+                <div class="container py-5">
+                    <div class="row align-items-center g-4">
+                        <div class="col-lg-6 text-center text-lg-start">
+                            <h1 class="display-4 fw-bold mb-3" style="color: #4a7c59;">Kulit Sehat,<br>Cantik Alami</h1>
+                            <p class="text-muted mb-4 fs-5">Skincare berkualitas dengan bahan terbaik untuk kulitmu.</p>
+                            <a href="produk.html" class="btn btn-lg px-4 py-2 rounded-1 fs-6 text-white" style="background-color: #4a7c59;">Beli Sekarang</a>
+                        </div>
+                        <div class="col-lg-6 text-center position-relative">
+                            <img src="produk.jpeg" alt="Skincare Products" class="img-fluid rounded hero-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="kategori-section" class="py-5 bg-white">
+        <div class="container text-center py-4">
+            <h3 class="fw-bold text-uppercase tracking-wide mb-5">Kategori Produk</h3>
+            <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-5 g-4 justify-content-center">
+                <div class="col">
+                    <div class="category-item mx-auto">
+                        <div class="icon-box bg-soft-green"><i class="fa-solid fa-pump-soap text-success"></i></div>
+                        <h6 class="fw-bold mt-3">Facial Wash</h6>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-item mx-auto">
+                        <div class="icon-box bg-soft-orange"><i class="fa-solid fa-bottle-droplet text-warning"></i></div>
+                        <h6 class="fw-bold mt-3">Toner</h6>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-item mx-auto">
+                        <div class="icon-box bg-soft-purple"><i class="fa-solid fa-prescription-bottle text-purple"></i></div>
+                        <h6 class="fw-bold mt-3">Serum</h6>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-item mx-auto">
+                        <div class="icon-box bg-soft-blue"><i class="fa-solid fa-jar text-info"></i></div>
+                        <h6 class="fw-bold mt-3">Moisturizer</h6>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="category-item mx-auto">
+                        <div class="icon-box bg-soft-yellow"><i class="fa-solid fa-sun text-danger"></i></div>
+                        <h6 class="fw-bold mt-3">Sunscreen</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="produk-section" class="pb-5 bg-white">
+        <div class="container">
+            <div class="row g-4 row-cols-1 row-cols-sm-2 row-cols-md-4">
+                <div class="col">
+                    <div class="card h-100 border-0 product-card shadow-sm p-3">
+                        <div class="bg-light rounded p-4 text-center">
+                            <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=300&q=80" alt="Facial Wash" class="img-fluid product-img">
+                        </div>
+                        <div class="card-body text-center px-0 pb-0">
+                            <h5 class="fw-bold fs-6 text-dark mb-1">Serein Skin Blueberry Smooth Cleanser</h5>
+                            <p class="text-muted small mb-3">Rp 80.000</p>
+                            <a href="#" class="btn btn-outline-success w-100 rounded-1 btn-sm py-2">Lihat Detail</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 border-0 product-card shadow-sm p-3">
+                        <div class="bg-light rounded p-4 text-center">
+                            <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=300&q=80" alt="Toner" class="img-fluid product-img">
+                        </div>
+                        <div class="card-body text-center px-0 pb-0">
+                            <h5 class="fw-bold fs-6 text-dark mb-1"> Serein Skin Ceramide Barrier Cream</h5>
+                            <p class="text-muted small mb-3">Rp 50.000</p>
+                            <a href="#" class="btn btn-outline-success w-100 rounded-1 btn-sm py-2">Lihat Detail</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 border-0 product-card shadow-sm p-3">
+                        <div class="bg-light rounded p-4 text-center">
+                            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=300&q=80" alt="Serum" class="img-fluid product-img">
+                        </div>
+                        <div class="card-body text-center px-0 pb-0">
+                            <h5 class="fw-bold fs-6 text-dark mb-1">Serein Skin Glow Hydrating Facial Wash</h5>
+                            <p class="text-muted small mb-3">Rp 100.000</p>
+                            <a href="#" class="btn btn-outline-success w-100 rounded-1 btn-sm py-2">Lihat Detail</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 border-0 product-card shadow-sm p-3">
+                        <div class="bg-light rounded p-4 text-center">
+                            <img src="moisturizer.jpeg" alt="Moisturizer" class="img-fluid product-img">
+                        </div>
+                        <div class="card-body text-center px-0 pb-0">
+                            <h5 class="fw-bold fs-6 text-dark mb-1">Glad2Glow  Niacinamide Brightening Moisturizer</h5>
+                            <p class="text-muted small mb-3">Rp 38.500</p>
+                            <a href="#" class="btn btn-outline-success w-100 rounded-1 btn-sm py-2">Lihat Detail</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 position-relative overflow-hidden" style="background-color: #e2ece9;">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-md-5 text-center">
+                    <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=500&q=80" alt="Model" class="img-fluid rounded-circle banner-model-img">
+                </div>
+                <div class="col-md-7 text-center text-md-start">
+                    <h2 class="fw-bold lh-base mb-3" style="color: #4a7c59;">Kulit Sehat Dimulai<br>dari perawatan yang tepat</h2>
+                    <p class="text-muted mb-4">Dapatkan kulit sehat dan bercahaya dengan rangkaian skincare terbaik kami.</p>
+                    <a href="#produk-section" class="btn px-4 py-2 rounded-1 text-white" style="background-color: #4a7c59;">LIHAT PRODUK</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="keunggulan-section" class="py-5 bg-white text-center">
+        <div class="container py-4">
+            <h4 class="fw-bold text-uppercase tracking-wide mb-5">Kenapa Memilih Kami?</h4>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-box px-3">
+                        <div class="feature-icon mb-3"><i class="fa-solid fa-leaf fs-3" style="color: #b07d83;"></i></div>
+                        <h6 class="fw-bold mb-2">Bahan Berkualitas</h6>
+                        <p class="text-muted small px-lg-4">Menggunakan bahan alami dan aman untuk kulit.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-box px-3">
+                        <div class="feature-icon mb-3"><i class="fa-solid fa-circle-check fs-3" style="color: #b07d83;"></i></div>
+                        <h6 class="fw-bold mb-2">Aman & Teruji</h6>
+                        <p class="text-muted small px-lg-4">Telah teruji dermatologis dan BPOM.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-box px-3">
+                        <div class="feature-icon mb-3"><i class="fa-solid fa-headset fs-3" style="color: #b07d83;"></i></div>
+                        <h6 class="fw-bold mb-2">Customer Care</h6>
+                        <p class="text-muted small px-lg-4">Layanan pelanggan siap membantu anda.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang-kami-section" class="py-5 bg-white text-center border-top">
+        <div class="container py-4">
+            <h4 class="fw-bold text-uppercase tracking-wide mb-3">Tentang Kami</h4>
+            <p class="text-muted mx-auto" style="max-width: 700px;">Nabila Skincare berkomitmen memberikan solusi perawatan wajah terbaik yang disesuaikan khusus untuk keunikan kulit tropis Anda.</p>
+        </div>
+    </section>
+
+    <footer id="kontak-section" class="footer pt-5 pb-3" style="background-color: #fbd2d7;">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="logo.png" alt="Nabila Skincare Logo" class="footer-logo-img me-2" style="width: 45px; height: 45px; object-fit: contain;">
+                        <span class="fw-bold tracking-wide fs-5 text-dark">NABILA SKINCARE</span>
+                    </div>
+                    <p class="small text-secondary mb-4">Skincare terbaik untuk kulit sehat dan bercahaya setiap hari.</p>
+                    <div class="d-flex gap-3 social-icons">
+                        <a href="#" class="text-secondary"><i class="fa-brands fa-youtube fs-5"></i></a>
+                        <a href="#" class="text-secondary"><i class="fa-brands fa-twitter fs-5"></i></a>
+                        <a href="#" class="text-secondary"><i class="fa-brands fa-facebook-f fs-5"></i></a>
+                        <a href="#" class="text-secondary"><i class="fa-brands fa-instagram fs-5"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold text-uppercase tracking-wider small mb-3 text-dark">Navigasi</h6>
+                    <ul class="list-unstyled footer-links small">
+                        <li><a href="#heroCarousel" class="text-secondary text-decoration-none">Beranda</a></li>
+                        <li><a href="#kategori-section" class="text-secondary text-decoration-none">Kategori</a></li>
+                        <li><a href="#produk-section" class="text-secondary text-decoration-none">Produk</a></li>
+                        <li><a href="#keunggulan-section" class="text-secondary text-decoration-none">Keunggulan</a></li>
+                        <li><a href="#tentang-kami-section" class="text-secondary text-decoration-none">Tentang Kami</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none">Artikel</a></li>
+                        <li><a href="#kontak-section" class="text-secondary text-decoration-none">Kontak</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold text-uppercase tracking-wider small mb-3 text-dark">Informasi</h6>
+                    <ul class="list-unstyled footer-links small">
+                        <li><a href="#" class="text-secondary text-decoration-none">Cara Order</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none">Pembayaran</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none">Pengiriman</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none">Kebijakan Privasi</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none">Syarat & Ketentuan</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold text-uppercase tracking-wider small mb-3 text-dark">Kontak</h6>
+                    <ul class="list-unstyled footer-contact small text-secondary">
+                        <li class="d-flex align-items-start mb-2">
+                            <i class="fa-solid fa-map-marker-alt me-2 mt-1"></i>
+                            <span>Jl. Imam Bonjol No 123, Kisaran, Indonesia</span>
+                        </li>
+                        <li class="mb-2"><i class="fa-solid fa-phone me-2"></i> 0897-6754-9873</li>
+                        <li><i class="fa-solid fa-envelope me-2"></i> hello@skincare.com</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-12 text-center text-lg-start position-relative">
+                    <div class="chat-box p-3 bg-white text-dark rounded shadow-sm text-start">
+                        <p class="small fw-semibold mb-2">Chat dengan kami!</p>
+                        <div class="input-group input-group-sm">
+                            <input type="text" class="form-control border-light-subtle bg-light" placeholder="Ketik pesan...">
+                            <button class="btn btn-sm text-white" style="background-color: #b07d83;" type="button"><i class="fa-solid fa-paper-plane"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div> 
+            <hr class="border-secondary opacity-20">
+            <div class="text-center small text-secondary pt-2">
+                &copy; 2026 Nabila Skincare. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+   <script>
+    function updateLoginButton() {
+        const loginBtn = document.getElementById('loginBtn');
+        if (loginBtn && localStorage.getItem('isLoggedIn') === 'true') {
+            loginBtn.textContent = 'AKUN';
+            loginBtn.href = 'profile.html'; 
+            console.log("Tombol berhasil diubah menjadi AKUN");
+        }
+    }
+
+    // Jalankan saat halaman selesai dimuat
+    window.onload = updateLoginButton;
+
+    // Tambahan: Jalankan lagi jika ada proses lain yang mengubah tombol
+    setTimeout(updateLoginButton, 500); 
+</script>
+
+
+    <script>
+    function updateBadge() {
+        const cart = JSON.parse(localStorage.getItem('cart')) || [];
+        const badge = document.getElementById('cart-badge');
+        
+        if (cart.length > 0) {
+            badge.innerText = cart.length; // Ubah angka sesuai jumlah barang
+            badge.style.display = 'block'; // Tampilkan badge
+        } else {
+            badge.style.display = 'none';  // Sembunyikan jika kosong
+        }
+    }
+
+    // Jalankan saat halaman dibuka
+    updateBadge();
+
+    
+</script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

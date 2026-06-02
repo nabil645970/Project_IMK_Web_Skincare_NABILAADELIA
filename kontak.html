@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hubungi Kami | Nabila Skincare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        :root {
+            --white: #ffffff;
+            --soft-pink: #fdf2f2;
+            --accent-pink: #b07d83;
+            --text-dark: #1a1a1a;
+            --border-color: #e5e5e5;
+        }
+
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #fafafa; }
+
+        /* Navbar Putih dengan Kembali ke Home */
+        .header-nav {
+            background: var(--white);
+            padding: 20px 0;
+            border-bottom: 1px solid var(--border-color);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        .back-nav { 
+            text-decoration: none; 
+            color: #666; 
+            font-size: 0.75rem; 
+            text-transform: uppercase; 
+            letter-spacing: 2px; 
+            font-weight: 600;
+        }
+        .back-nav:hover { color: var(--accent-pink); }
+
+        .main-wrapper { padding: 140px 0 100px; }
+
+        /* Kartu Support yang rapi */
+        .support-card {
+            background: var(--white);
+            border: 1px solid var(--border-color);
+            padding: 25px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            transition: 0.3s;
+        }
+        .support-card:hover { border-color: var(--accent-pink); }
+        
+        .icon-box {
+            width: 50px;
+            height: 50px;
+            background: var(--soft-pink);
+            color: var(--accent-pink);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            flex-shrink: 0;
+        }
+
+        .support-title { font-weight: 600; font-size: 1rem; margin-bottom: 2px; }
+        .support-desc { color: #666; font-size: 0.85rem; margin-bottom: 0; }
+
+        /* Form area */
+        .form-card { background: var(--white); border: 1px solid var(--border-color); padding: 40px; border-radius: 20px; }
+        .form-control { border: 1px solid var(--border-color); padding: 12px 15px; border-radius: 10px; }
+        .btn-submit { background: var(--accent-pink); color: white; padding: 12px 30px; border-radius: 10px; border: none; width: 100%; font-weight: 600; }
+
+        footer { 
+            background-color: #b07d83; /* Warna Pink */
+            padding: 40px 0; 
+            border-top: 1px solid #fce4e4; 
+            text-align: center;
+            font-size: 0.8rem; 
+            color: #fdf2f2; /* Warna teks pink tua agar kontras */
+            text-transform: uppercase; 
+            letter-spacing: 2px;
+        
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="header-nav">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a href="index.html" class="back-nav"><i class="fa-solid fa-arrow-left me-2"></i>KEMBALI KE BERANDA</a>
+        </div>
+    </nav>
+
+    <main class="main-wrapper container">
+        <div class="row g-4 align-items-start">
+            <div class="col-lg-4">
+                <h4 class="mb-4 fw-bold">Pusat Bantuan</h4>
+                <div class="d-flex flex-column gap-3">
+                    <div class="support-card">
+                        <div class="icon-box"><i class="fa-brands fa-whatsapp"></i></div>
+                        <div>
+                            <div class="support-title">WhatsApp</div>
+                            <div class="support-desc">+62 812-3456-7890</div>
+                        </div>
+                    </div>
+                    <div class="support-card">
+                        <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <div class="support-title">Email</div>
+                            <div class="support-desc">hello@nabilaskincare.com</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-8">
+                <div class="form-card">
+                    <h4 class="mb-4">Kirim Pesan ke Kami</h4>
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="small fw-bold mb-1">Nama Lengkap</label>
+                                <input type="text" class="form-control" placeholder="Tulis nama Anda">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="small fw-bold mb-1">Email</label>
+                                <input type="email" class="form-control" placeholder="Contoh: nama@gmail.com">
+                            </div>
+                            <div class="col-12">
+                                <label class="small fw-bold mb-1">Pesan</label>
+                                <textarea class="form-control" rows="6" placeholder="Apa yang bisa kami bantu?"></textarea>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn-submit">Kirim Pesan</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">&copy; 2026 Nabila Skincare. All Rights Reserved.</div>
+    </footer>
+
+</body>
+</html>

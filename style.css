@@ -1,0 +1,249 @@
+/* GLOBAL STYLES */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #4a3e3d; /* Warna teks cokelat tua lembut agar serasi dengan pink */
+    background-color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* WARNA TEMA: PINK ESTETIK (AESTHETIC SOFT PINK) */
+:root {
+    --dark-green: #e5989b;        /* Mengganti hijau botol dengan Pink Dusty Romantis */
+    --light-cream: #fff5f5;       /* Mengganti krem dengan Putih Merona (Blush White) */
+    --soft-green: #ffe5ec;        /* Pink Susu Lembut */
+    --accent-pink: #ffb7b2;       /* Pink Pastel Cerah */
+}
+
+/* CUSTOM BUTTONS & COLORS */
+.btn-dark-green {
+    background-color: var(--dark-green);
+    color: #ffffff;
+    border: none;
+    transition: all 0.3s ease;
+}
+.btn-dark-green:hover {
+    background-color: #b5838d; /* Pink kecokelatan saat di-hover */
+    color: #ffffff;
+}
+.text-dark-green {
+    color: var(--dark-green);
+}
+.bg-light-cream {
+    background-color: var(--light-cream);
+}
+.tracking-wide {
+    letter-spacing: 1px;
+}
+.tracking-wider {
+    letter-spacing: 2px;
+}
+
+/* NAVBAR CUSTOMIZATION */
+.navbar {
+    border-bottom: 1px solid #ffe5ec;
+}
+.navbar-brand .fa-leaf {
+    color: var(--dark-green) !important;
+}
+.navbar-brand span {
+    color: var(--dark-green);
+    font-weight: 700;
+}
+.nav-link {
+    color: #6c5a59 !important;
+    transition: color 0.3s;
+}
+.nav-link.active, .nav-link:hover {
+    color: var(--dark-green) !important;
+    font-weight: 600;
+}
+
+/* HERO SECTION */
+.hero-img {
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 20px !important; /* Membuat sudut gambar melengkung estetis */
+}
+.carousel-indicators button.active {
+    background-color: var(--dark-green) !important;
+}
+
+/* KATEGORI PRODUK (WARNA PASTEL) */
+.icon-box {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin: 0 auto;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.category-item:hover .icon-box {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(229, 152, 155, 0.3);
+}
+
+/* Ikon dengan tone warna senada tema pink */
+.bg-soft-green { background-color: #ffe5ec; }
+.text-success { color: #ffb7b2 !important; }
+
+.bg-soft-orange { background-color: #ffeedd; }
+.text-warning { color: #ffb37e !important; }
+
+.bg-soft-purple { background-color: #f0e6ef; }
+.text-purple { color: #c77dff; }
+
+.bg-soft-blue { background-color: #e8f0fe; }
+.text-info { color: #90e0ef; }
+
+.bg-soft-yellow { background-color: #fff0f3; }
+.text-danger { color: #ff85a1; }
+
+/* DAFTAR PRODUK */
+.product-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    background: #ffffff;
+    border: 1px solid #ffe5ec !important;
+    border-radius: 12px !important;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(229, 152, 155, 0.15) !important;
+}
+.product-card .bg-light {
+    background-color: var(--light-cream) !important;
+    border-radius: 10px;
+}
+.product-img {
+    height: 180px;
+    object-fit: contain;
+}
+.btn-outline-success {
+    color: var(--dark-green);
+    border-color: var(--dark-green);
+}
+.btn-outline-success:hover {
+    background-color: var(--dark-green);
+    border-color: var(--dark-green);
+    color: #ffffff;
+}
+
+/* BANNER PROMO */
+.bg-soft-green-banner {
+    background-color: #fff0f3; /* Latar belakang banner pink sangat soft */
+}
+.banner-model-img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border: 8px solid #ffffff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+/* KENAPA MEMILIH KAMI */
+.feature-icon .fa-leaf,
+.feature-icon .fa-circle-check,
+.feature-icon .fa-headset {
+    color: var(--dark-green) !important;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #f7d6d7; /* Footer menggunakan warna Rose Gold lembut */
+    color: #4a3e3d !important;
+}
+.footer .navbar-brand span, 
+.footer .fa-leaf {
+    color: #b5838d !important;
+}
+.text-light-gray {
+    color: #6c5a59;
+}
+.footer-links li {
+    margin-bottom: 8px;
+}
+.footer-links a {
+    color: #6c5a59;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.footer-links a:hover {
+    color: #000000;
+}
+.footer-contact {
+    color: #6c5a59 !important;
+}
+.social-icons a {
+    color: #6c5a59 !important;
+    opacity: 0.8;
+    transition: opacity 0.2s;
+}
+.social-icons a:hover {
+    opacity: 1;
+    color: #000000 !important;
+}
+.chat-box {
+    max-width: 220px;
+    border-radius: 12px;
+    border: 1px solid #ffe5ec;
+}
+.chat-box .btn-success {
+    background-color: var(--dark-green);
+    border: none;
+}
+.chat-box .btn-success:hover {
+    background-color: #b5838d;
+}
+.small-text {
+    font-size: 0.8rem;
+}
+.op-30 {
+    opacity: 0.2;
+    border-color: #6c5a59 !important;
+}
+
+
+.brand-logo-img {
+    height: 50px;            /* Membatasi tinggi logo agar pas dengan tinggi menu navigasi */
+    width: auto;             /* Menjaga bentuk logo tetap proporsional dan tidak gepeng */
+    object-fit: contain;     /* Memastikan seluruh gambar logo termuat sempurna tanpa terpotong */
+    max-width: 100%;         /* Mencegah gambar melebihi batas elemen pembungkusnya */
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* Mengatur jarak antara teks brand agar pas di sebelah lingkaran logo */
+.navbar-brand span {
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-left: 5px;        /* Memberikan sedikit ruang pasca gambar logo */
+}
+
+
+@media (max-width: 991px) {
+    .brand-logo-img {
+        height: 40px;        /* Logo otomatis mengecil sedikit di layar HP agar tidak sesak */
+    }
+    .navbar-brand span {
+        font-size: 1rem !important; /* Ukuran teks menyesuaikan layar HP */
+    }
+}
+
+
+.d-flex.align-items-center img {
+    width: 45px !important;
+    height: 45px !important;
+    object-fit: contain !important;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.d-flex.align-items-center span {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+

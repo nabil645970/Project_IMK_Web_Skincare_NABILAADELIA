@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artikel Kesehatan Kulit - Nabila Skincare</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #fafafa; color: #333; }
+        
+        /* Tombol Kembali yang Elegan */
+        .btn-back { background-color: #b07d83; color: white; border-radius: 50px; padding: 8px 20px; transition: 0.3s; }
+        .btn-back:hover { background-color: #91565d; color: white; transform: translateX(-5px); }
+
+        /* Kartu Artikel Modern */
+        .article-card { 
+            border: none; 
+            border-radius: 20px; 
+            overflow: hidden; 
+            transition: 0.4s; 
+            background: #fff;
+        }
+
+        
+        .article-card:hover { transform: translateY(-10px); box-shadow: 0 20px 30px rgba(0,0,0,0.1); }
+        .article-img { height: 220px; object-fit: cover; }
+        
+        .badge-custom { background-color: #fbd2d7; color: #cabec0; font-size: 0.75rem; font-weight: 600; padding: 5px 12px; border-radius: 50px; }
+    </style>
+</head>
+<body>
+    
+
+    <div class="container py-5">
+        <a href="index.html" class="btn btn-back shadow-sm">
+            <i class="fa-solid fa-arrow-left me-2"></i> Kembali ke Beranda
+        </a>
+    </div>
+
+    <section class="pb-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h1 class="fw-bold" style="color: #c4848c;">Artikel</h1>
+                <p class="text-muted">Edukasi perawatan kulit terbaik untuk Anda setiap hari.</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card article-card shadow-sm h-100">
+                        <img src="face_mist.webp" class="card-img-top article-img" alt="Tips Kulit">
+                        <div class="card-body p-4">
+                            <span class="badge-custom">Tips Kecantikan</span>
+                            <h5 class="fw-bold mt-3">Rahasia Kulit Glowing di Cuaca Tropis</h5>
+                            <p class="text-muted small mt-2">Menjaga kelembapan wajah di iklim panas membutuhkan rutinitas yang tepat. Temukan caranya di sini.</p>
+                            <a href="#" class="text-decoration-none fw-bold" style="color: #a8676f;">Baca Artikel <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card article-card shadow-sm h-100">
+                        <img src="vit_serum.jpeg" class="card-img-top article-img" alt="Serum">
+                        <div class="card-body p-4">
+                            <span class="badge-custom">Edukasi</span>
+                            <h5 class="fw-bold mt-3">Serum vs Moisturizer, Apa Bedanya?</h5>
+                            <p class="text-muted small mt-2">Banyak yang bingung, pelajari perbedaan mendasar fungsi keduanya untuk kesehatan skin barrier Anda.</p>
+                            <a href="#" class="text-decoration-none fw-bold" style="color: #a8676f;">Baca Artikel <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card article-card shadow-sm h-100">
+                        <img src="sunscreen.jpeg" class="card-img-top article-img" alt="Sunscreen">
+                        <div class="card-body p-4">
+                            <span class="badge-custom">Penting</span>
+                            <h5 class="fw-bold mt-3">Mengapa Sunscreen Adalah Kunci</h5>
+                            <p class="text-muted small mt-2">Proteksi UV bukan sekadar pilihan, tapi langkah mutlak untuk mencegah penuaan dini pada kulit.</p>
+                            <a href="#" class="text-decoration-none fw-bold" style="color: #a8676f;">Baca Artikel <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <footer class="py-4 border-top text-center mt-5" style="background-color: #b07d83;">
+        <p class="small text-muted mb-0">&copy; 2026 Nabila Skincare. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+    function updateBadge() {
+        const cart = JSON.parse(localStorage.getItem('cart')) || [];
+        const badge = document.getElementById('cart-badge');
+        
+        if (cart.length > 0) {
+            badge.innerText = cart.length; // Ubah angka sesuai jumlah barang
+            badge.style.display = 'block'; // Tampilkan badge
+        } else {
+            badge.style.display = 'none';  // Sembunyikan jika kosong
+        }
+    }
+
+    // Jalankan saat halaman dibuka
+    updateBadge();
+</script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
